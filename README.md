@@ -29,7 +29,6 @@ node main.ts
 The program checks the line against the brief (one line, 1–199
 characters, opening with its star rating; this one is 169), then
 writes it as UTF-8 to `/output/entry.txt`, the file the judges read.
-`main.py` does the same in Python.
 
 ## License
 
